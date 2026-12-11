@@ -571,9 +571,10 @@ Things a reader should know before judging this code:
   both exercised end to end (Ethereal returned a working preview URL); the
   `smtp` branch is implemented and typechecked but untested against a real
   server.
-- **Docker Compose and the CI workflow have not been executed as such.** Docker
-  is not available in the environment this was built in, and the workflow has
-  not run on GitHub Actions. Every command either of them runs — `npm ci`,
+- **Docker Compose has not been executed as such.** Docker is not available in
+  the environment this was built in. The CI workflow does run on GitHub Actions
+  (lint, format, typecheck, build and the test suite; green since August 2026).
+  Every command Compose runs — `npm ci`,
   `keys:generate`, `lint:check`, `format:check`, `typecheck`, `build`,
   `migration:run`, `migration:show`, `migration:revert`, `test:ci` — was run
   locally against a real PostgreSQL 18.4 and passes, and the container's exact
